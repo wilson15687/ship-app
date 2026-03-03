@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>北九州旅記 🐻</title>
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@500;700&display=swap');
+        body { font-family: 'Quicksand', sans-serif; background-color: #FFF9E1; color: #5D4037; margin: 0; padding: 0; }
+        .bg-bear { background: linear-gradient(180deg, #FBB03B 0%, #FFD100 100%); }
+        .card-shadow { box-shadow: 0 8px 20px rgba(251, 176, 59, 0.15); }
+        .hidden { display: none !important; }
+    </style>
+</head>
+<body class="pb-32">
+    <header class="bg-bear p-8 rounded-b-[50px] shadow-lg text-center">
+        <h1 class="text-3xl font-bold text-[#5D4037]">北九州旅記 🐻</h1>
+    </header>
+
+    <main class="p-6">
+        <div id="view-itinerary" class="space-y-6">
+            <h2 class="text-xl font-bold">Day 1 - 博多 (4/19)</h2>
+            <div class="bg-white rounded-3xl p-6 card-shadow border border-[#FBB03B]/20">
+                <div class="text-[#FBB03B] font-bold text-xs mb-1">18:20 抵達</div>
+                <h3 class="text-lg font-bold mb-2">福岡機場 ➔ 飯店</h3>
+                <button onclick="window.open('https://www.google.com/maps/dir/?api=1&destination=$33.5859,130.4439')" class="w-full bg-[#FFF9E1] text-[#5D4037] py-2 rounded-xl font-bold border border-[#FBB03B]">📍 導航</button>
+            </div>
+
+            <h2 class="text-xl font-bold">Day 2 - 由布院 (4/20)</h2>
+            <div class="bg-white rounded-3xl p-6 card-shadow border border-[#FBB03B]/20">
+                <div class="text-[#FBB03B] font-bold text-xs mb-1">10:11 出發</div>
+                <h3 class="text-lg font-bold mb-2">由布院之森 3 號</h3>
+                <p class="text-sm text-gray-500 mb-2">博多站 5 號月台</p>
+                <button onclick="window.open('https://www.google.com/maps/dir/?api=1&destination=$33.5897,130.4207')" class="w-full bg-[#FFF9E1] text-[#5D4037] py-2 rounded-xl font-bold border border-[#FBB03B]">📍 導航</button>
+            </div>
+
+            <h2 class="text-xl font-bold">Day 3 - 糸島 (4/21)</h2>
+            <div class="bg-white rounded-3xl p-6 card-shadow border border-[#FBB03B]/20">
+                <div class="text-[#FBB03B] font-bold text-xs mb-1">08:50 集合</div>
+                <h3 class="text-lg font-bold mb-2">一日遊集合點</h3>
+                <p class="text-sm text-gray-500 mb-2">筑紫口 Oriental Hotel 前</p>
+                <button onclick="window.open('https://www.google.com/maps/dir/?api=1&destination=$33.5901,130.4220')" class="w-full bg-[#FFF9E1] text-[#5D4037] py-2 rounded-xl font-bold border border-[#FBB03B]">📍 導航</button>
+            </div>
+
+            <h2 class="text-xl font-bold">Day 4 - 市區爆買 (4/22)</h2>
+            <div class="bg-white rounded-3xl p-6 card-shadow border border-[#FBB03B]/20">
+                <div class="text-[#FBB03B] font-bold text-xs mb-1">11:00 開始</div>
+                <h3 class="text-lg font-bold mb-2">LaLaport 福岡</h3>
+                <p class="text-sm text-gray-500 mb-2">1:1 鋼彈，買潮牌</p>
+                <button onclick="window.open('https://www.google.com/maps/dir/?api=1&destination=$33.5623,130.4442')" class="w-full bg-[#FFF9E1] text-[#5D4037] py-2 rounded-xl font-bold border border-[#FBB03B]">📍 導航</button>
+            </div>
+
+            <h2 class="text-xl font-bold">Day 5 - 回國 (4/23)</h2>
+            <div class="bg-white rounded-3xl p-6 card-shadow border border-[#FBB03B]/20">
+                <div class="text-[#FBB03B] font-bold text-xs mb-1">19:20 起飛</div>
+                <h3 class="text-lg font-bold mb-2">長榮 BR101</h3>
+                <p class="text-sm text-gray-500 mb-2">請於 16:50 前抵達機場</p>
+                <button onclick="window.open('https://www.google.com/maps/dir/?api=1&destination=$33.5859,130.4439')" class="w-full bg-[#FFF9E1] text-[#5D4037] py-2 rounded-xl font-bold border border-[#FBB03B]">📍 導航</button>
+            </div>
+        </div>
+
+        <div id="view-tools" class="hidden space-y-6">
+            <div class="bg-white p-6 rounded-3xl card-shadow">
+                <h3 class="font-bold mb-2">✈️ 航班 (EVA AIR)</h3>
+                <p class="text-sm">去程: BR102 (15:10-18:20)</p>
+                <p class="text-sm">回程: BR101 (19:20-20:45)</p>
+            </div>
+            <div class="bg-[#5D4037] p-6 rounded-3xl text-[#FFD100]">
+                <h3 class="font-bold mb-2 text-white">🎫 預約憑證</h3>
+                <p class="text-sm">糸島: KLK-ITOS-0421</p>
+                <p class="text-sm">由布院: [在此填寫]</p>
+            </div>
+        </div>
+    </main>
+
+    <nav class="fixed bottom-6 left-1/2 -translate-x-1/2 w-[80%] bg-white/90 backdrop-blur-md h-16 rounded-full shadow-2xl flex justify-around items-center border border-[#FBB03B]/20">
+        <button onclick="document.getElementById('view-itinerary').classList.remove('hidden'); document.getElementById('view-tools').classList.add('hidden'); window.scrollTo(0,0);" class="text-[#FBB03B] font-bold text-sm px-6 py-2">📍 行程</button>
+        <button onclick="document.getElementById('view-tools').classList.remove('hidden'); document.getElementById('view-itinerary').classList.add('hidden'); window.scrollTo(0,0);" class="text-gray-400 font-bold text-sm px-6 py-2">🧰 工具</button>
+    </nav>
+</body>
+</html>
+撰寫內容給王婌華
